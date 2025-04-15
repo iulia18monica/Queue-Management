@@ -1,0 +1,256 @@
+=== Simulare începută la 2025-04-14 18:10:13 ===
+
+Timp 0:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (2t, 5s) (3t, 5s) (3t, 5s) (4t, 4s) (5t, 4s) 
+
+Timp 1:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (2t, 5s) (3t, 5s) (3t, 5s) (4t, 4s) (5t, 4s) 
+
+Timp 2:
+  Coada 1: [(2t, 5s)]
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (3t, 5s) (3t, 5s) (4t, 4s) (5t, 4s) 
+
+Timp 3:
+  Coada 1: [(2t, 5s), (3t, 5s)]
+  Coada 2: [(3t, 5s)]
+  Clienți care nu au ajuns: (4t, 4s) (5t, 4s) 
+
+Timp 4:
+  Coada 1: [(2t, 4s), (3t, 5s)]
+  Coada 2: [(3t, 5s), (4t, 4s)]
+  Clienți care nu au ajuns: (5t, 4s) 
+
+Timp 5:
+  Coada 1: [(2t, 3s), (3t, 5s), (5t, 4s)]
+  Coada 2: [(3t, 4s), (4t, 4s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 6:
+  Coada 1: [(2t, 2s), (3t, 5s), (5t, 4s)]
+  Coada 2: [(3t, 3s), (4t, 4s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 7:
+  Coada 1: [(2t, 1s), (3t, 5s), (5t, 4s)]
+  Coada 2: [(3t, 2s), (4t, 4s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 8:
+  Coada 1: [(3t, 5s), (5t, 4s)]
+  Coada 2: [(3t, 1s), (4t, 4s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 9:
+  Coada 1: [(3t, 4s), (5t, 4s)]
+  Coada 2: [(4t, 4s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 10:
+  Coada 1: [(3t, 3s), (5t, 4s)]
+  Coada 2: [(4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 11:
+  Coada 1: [(3t, 2s), (5t, 4s)]
+  Coada 2: [(4t, 2s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 12:
+  Coada 1: [(3t, 1s), (5t, 4s)]
+  Coada 2: [(4t, 1s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 13:
+  Coada 1: [(5t, 4s)]
+  Coada 2: inchisa
+  Clienți care nu au ajuns: niciunul
+
+Timp 14:
+  Coada 1: [(5t, 3s)]
+  Coada 2: inchisa
+  Clienți care nu au ajuns: niciunul
+
+Timp 15:
+  Coada 1: [(5t, 2s)]
+  Coada 2: inchisa
+  Clienți care nu au ajuns: niciunul
+
+Timp 16:
+  Coada 1: [(5t, 1s)]
+  Coada 2: inchisa
+  Clienți care nu au ajuns: niciunul
+
+Timp 17:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: niciunul
+
+=== Simulare începută la 2025-04-14 20:04:37 ===
+
+Timp 0:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (2t, 4s) (3t, 3s) (3t, 5s) (3t, 6s) (4t, 3s) 
+
+Timp 1:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (2t, 4s) (3t, 3s) (3t, 5s) (3t, 6s) (4t, 3s) 
+
+Timp 2:
+  Coada 1: [(2t, 4s)]
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (3t, 3s) (3t, 5s) (3t, 6s) (4t, 3s) 
+
+Timp 3:
+  Coada 1: [(2t, 4s), (3t, 6s)]
+  Coada 2: [(3t, 3s), (3t, 5s)]
+  Clienți care nu au ajuns: (4t, 3s) 
+
+Timp 4:
+  Coada 1: [(2t, 3s), (3t, 6s)]
+  Coada 2: [(3t, 3s), (3t, 5s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 5:
+  Coada 1: [(2t, 2s), (3t, 6s)]
+  Coada 2: [(3t, 2s), (3t, 5s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 6:
+  Coada 1: [(2t, 1s), (3t, 6s)]
+  Coada 2: [(3t, 1s), (3t, 5s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 7:
+  Coada 1: [(3t, 6s)]
+  Coada 2: [(3t, 5s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 8:
+  Coada 1: [(3t, 5s)]
+  Coada 2: [(3t, 4s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 9:
+  Coada 1: [(3t, 4s)]
+  Coada 2: [(3t, 3s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 10:
+  Coada 1: [(3t, 3s)]
+  Coada 2: [(3t, 2s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 11:
+  Coada 1: [(3t, 2s)]
+  Coada 2: [(3t, 1s), (4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 12:
+  Coada 1: [(3t, 1s)]
+  Coada 2: [(4t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 13:
+  Coada 1: inchisa
+  Coada 2: [(4t, 2s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 14:
+  Coada 1: inchisa
+  Coada 2: [(4t, 1s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 15:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: niciunul
+
+=== Simulare începută la 2025-04-14 23:08:23 ===
+
+Timp 0:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (2t, 3s) (2t, 6s) (2t, 6s) (3t, 6s) (3t, 4s) 
+
+Timp 1:
+  Coada 1: inchisa
+  Coada 2: inchisa
+  Clienți care nu au ajuns: (2t, 3s) (2t, 6s) (2t, 6s) (3t, 6s) (3t, 4s) 
+
+Timp 2:
+  Coada 1: [(2t, 3s), (2t, 6s)]
+  Coada 2: [(2t, 6s)]
+  Clienți care nu au ajuns: (3t, 6s) (3t, 4s) 
+
+Timp 3:
+  Coada 1: [(2t, 3s), (2t, 6s), (3t, 4s)]
+  Coada 2: [(2t, 6s), (3t, 6s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 4:
+  Coada 1: [(2t, 2s), (2t, 6s), (3t, 4s)]
+  Coada 2: [(2t, 5s), (3t, 6s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 5:
+  Coada 1: [(2t, 1s), (2t, 6s), (3t, 4s)]
+  Coada 2: [(2t, 4s), (3t, 6s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 6:
+  Coada 1: [(2t, 6s), (3t, 4s)]
+  Coada 2: [(2t, 3s), (3t, 6s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 7:
+  Coada 1: [(2t, 5s), (3t, 4s)]
+  Coada 2: [(2t, 2s), (3t, 6s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 8:
+  Coada 1: [(2t, 4s), (3t, 4s)]
+  Coada 2: [(2t, 1s), (3t, 6s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 9:
+  Coada 1: [(2t, 3s), (3t, 4s)]
+  Coada 2: [(3t, 6s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 10:
+  Coada 1: [(2t, 2s), (3t, 4s)]
+  Coada 2: [(3t, 5s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 11:
+  Coada 1: [(2t, 1s), (3t, 4s)]
+  Coada 2: [(3t, 4s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 12:
+  Coada 1: [(3t, 4s)]
+  Coada 2: [(3t, 3s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 13:
+  Coada 1: [(3t, 3s)]
+  Coada 2: [(3t, 2s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 14:
+  Coada 1: [(3t, 2s)]
+  Coada 2: [(3t, 1s)]
+  Clienți care nu au ajuns: niciunul
+
+Timp 15:
+  Coada 1: [(3t, 1s)]
+  Coada 2: inchisa
+  Clienți care nu au ajuns: niciunul
+
