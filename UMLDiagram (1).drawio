@@ -1,0 +1,169 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.12">
+  <diagram name="Page-1" id="iaWl3o7g1-9JDUDE_0cW">
+    <mxGraphModel dx="2725" dy="1022" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-5" value="Simulation" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="480" width="360" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-6" value="&lt;div&gt;- maxSimulationTime: int&amp;nbsp;&lt;/div&gt;&lt;div&gt;- clients: List&amp;lt;Client&amp;gt;&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- scheduler: Scheduler&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- cozi: List&amp;lt;Casa&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- currentTime: int&amp;nbsp;&lt;/div&gt;&lt;div&gt;- clientsInQueuesPerSecond: int[]&amp;nbsp;&lt;/div&gt;&lt;div&gt;- peakHour: int&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- maxClientsInQueues: int&amp;nbsp;&lt;/div&gt;&lt;div&gt;- currentInstance: Simulation&amp;nbsp;&lt;/div&gt;&lt;div&gt;- totalServiceTime: double&amp;nbsp;&lt;/div&gt;&lt;div&gt;- totalClientsServed: int&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-5">
+          <mxGeometry y="26" width="360" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-7" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-5">
+          <mxGeometry y="200" width="360" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-8" value="&lt;div&gt;+ Simulation(maxTime: int, clients: List&amp;lt;Client&amp;gt;, cozi: List&amp;lt;Casa&amp;gt;)&lt;/div&gt;&lt;div&gt;+ run(): void&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ static getCurrentTime(): int&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ static updateGUI(): void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-5">
+          <mxGeometry y="208" width="360" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-13" value="SimulationFrame" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-240" y="550" width="380" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-14" value="&lt;div&gt;- txtClients: JTextField&amp;nbsp;&lt;/div&gt;&lt;div&gt;- txtQueues: JTextField&amp;nbsp;&lt;/div&gt;&lt;div&gt;- txtArrivalMin: JTextField&amp;nbsp;&lt;/div&gt;&lt;div&gt;- txtArrivalMax: JTextField&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- txtServiceMin: JTextField&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- txtServiceMax: JTextField&lt;/span&gt;&lt;/div&gt;&lt;div&gt;- txtSimTime: JTextField&amp;nbsp;&lt;/div&gt;&lt;div&gt;- startBtn: JButton&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- case1Btn: JButton&amp;nbsp;&lt;/div&gt;&lt;div&gt;- case2Btn: JButton&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- case3Btn: JButton&amp;nbsp;&lt;/div&gt;&lt;div&gt;- logArea: JTextArea&amp;nbsp;&lt;/div&gt;&lt;div&gt;- timerLabel: JLabel&amp;nbsp;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-13">
+          <mxGeometry y="26" width="380" height="204" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-15" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-13">
+          <mxGeometry y="230" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-16" value="&lt;div&gt;+ SimulationFrame()&amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ appendLog(message: String): void&amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ showAverage(avg: double): void&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ setTimer(currentTime: int): void&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- createField(labelText: String, field: JTextField, color: Color): JPanel&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-13">
+          <mxGeometry y="238" width="380" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-17" value="Casa" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="870" y="335" width="270" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-18" value="&lt;div&gt;&amp;nbsp;- id: int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- clienti: BlockingQueue&amp;lt;Client&amp;gt;&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- running: boolean&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- totalWaitingTime: int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ clientsServed: int&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-17">
+          <mxGeometry y="26" width="270" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-19" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-17">
+          <mxGeometry y="110" width="270" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-20" value="&lt;div&gt;+ Casa(id: int)&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ addClient(client: Client): void&amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getClientQueueStatus(): String&amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ stop(): void&amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getAverageWaitingTime(): double&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getId(): int&amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getTotalServiceTime(): int&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ run(): void&amp;nbsp;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-17">
+          <mxGeometry y="118" width="270" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-21" value="Client" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-90" y="160" width="290" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-22" value="&lt;div&gt;- id: int&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- arrivalTime: int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;- serviceTime: int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;- waitingTime: int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;- remainingServiceTime: int&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-21">
+          <mxGeometry y="26" width="290" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-23" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-21">
+          <mxGeometry y="110" width="290" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-24" value="&lt;div&gt;+ Client(id: int, arrivalTime: int, serviceTime: int)&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getArrivalTime(): int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getServiceTime(): int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getWaitingTime(): int&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getRemainingServiceTime(): int&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ setWaitingTime(waitingTime: int): void&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ setRemainingServiceTime(time: int): void&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ toString(): String&amp;nbsp;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-21">
+          <mxGeometry y="118" width="290" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-25" value="Scheduler" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="250" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-26" value="&lt;div&gt;- cozi: List&amp;lt;Casa&amp;gt;&amp;nbsp;&lt;/div&gt;&lt;div&gt;- strategy: ClientStrategy&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-25">
+          <mxGeometry y="26" width="250" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-27" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-25">
+          <mxGeometry y="60" width="250" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-28" value="&lt;div&gt;+ Scheduler(cozi: List&amp;lt;Casa&amp;gt;)&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ dispatchClient(client: Client): void&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;+ getCozi(): List&amp;lt;Casa&amp;gt;&amp;nbsp;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-25">
+          <mxGeometry y="68" width="250" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-29" value="Generator" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="650" width="320" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-31" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-29">
+          <mxGeometry y="26" width="320" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-32" value="&lt;div&gt;+ generateClients(n: int, minArrival: int, maxArrival: int,&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;minService: int, maxService: int):&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;List&amp;lt;Client&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-29">
+          <mxGeometry y="34" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-34" value="GUI" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="900" width="510" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-35" value="&lt;div&gt;- frame: SimulationFrame&amp;nbsp;&lt;/div&gt;&lt;div&gt;- simThread: Thread&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-34">
+          <mxGeometry y="26" width="510" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-36" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-34">
+          <mxGeometry y="70" width="510" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-37" value="&lt;div&gt;+ main(args: String[]): void&amp;nbsp;&lt;/div&gt;&lt;div&gt;- setPresetCase(caseNumber: int): void&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- startSimulationFromInput(): void&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ updateState(currentTime: int, remainingClients: List&amp;lt;Client&amp;gt;, cozi: List&amp;lt;Casa&amp;gt;): void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ showFinalStats(avgWaitingTime: double, avgServiceTime: double, peakHour: int): void&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-34">
+          <mxGeometry y="78" width="510" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-38" value="ShortestQueueStrategy" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="60" width="280" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-40" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-38">
+          <mxGeometry y="26" width="280" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-41" value="+ addClient(cozi: List&amp;lt;Casa&amp;gt;, client: Client): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="itUNVh4tqcxJ77Qpqf4O-38">
+          <mxGeometry y="34" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-44" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ClientStrategy&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ addClient(cozi: List&amp;lt;Casa&amp;gt;, c: Client): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="240" y="65" width="250" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-45" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=1.008;entryY=0.962;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.064;exitY=-0.025;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-34" target="itUNVh4tqcxJ77Qpqf4O-14">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="340" y="868.67" as="sourcePoint" />
+            <mxPoint x="500" y="868.67" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-48" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=0.902;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.466;entryY=1.061;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-34" target="itUNVh4tqcxJ77Qpqf4O-32">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="850" y="810" as="sourcePoint" />
+            <mxPoint x="1010" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-49" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-5" target="itUNVh4tqcxJ77Qpqf4O-24">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="410" y="360" as="sourcePoint" />
+            <mxPoint x="570" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-50" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-5" target="itUNVh4tqcxJ77Qpqf4O-18">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="620" y="400" as="sourcePoint" />
+            <mxPoint x="780" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-52" value="" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0.163;entryY=1.063;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-5" target="itUNVh4tqcxJ77Qpqf4O-28">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="310" y="420" as="sourcePoint" />
+            <mxPoint x="390" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-53" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=0.283;entryY=0.008;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.002;exitY=-0.027;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-28" target="itUNVh4tqcxJ77Qpqf4O-17">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="860" y="230" as="sourcePoint" />
+            <mxPoint x="1020" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-54" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=0.575;entryY=0.996;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-25" target="itUNVh4tqcxJ77Qpqf4O-44">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="680" y="140" as="sourcePoint" />
+            <mxPoint x="840" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-56" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-41" target="itUNVh4tqcxJ77Qpqf4O-17">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="960" y="200" as="sourcePoint" />
+            <mxPoint x="1120" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-58" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;entryX=-0.016;entryY=0.222;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-24" target="itUNVh4tqcxJ77Qpqf4O-18">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="320" y="350" as="sourcePoint" />
+            <mxPoint x="480" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-60" value="" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;exitX=0.456;exitY=1.064;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.386;entryY=-0.016;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-8" target="itUNVh4tqcxJ77Qpqf4O-34">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="480" y="830" as="sourcePoint" />
+            <mxPoint x="640" y="830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itUNVh4tqcxJ77Qpqf4O-62" value="" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.022;exitY=0.024;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="itUNVh4tqcxJ77Qpqf4O-41" target="itUNVh4tqcxJ77Qpqf4O-44">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="750" y="210" as="sourcePoint" />
+            <mxPoint x="910" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

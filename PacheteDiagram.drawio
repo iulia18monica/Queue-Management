@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="26.2.12">
+  <diagram name="Page-1" id="TI-i3tnx2Po7hMblyQE2">
+    <mxGraphModel dx="1871" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-1" value="Business Logic" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="250" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-2" value="Graphical User Interface" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="150" y="50" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-3" value="Data model" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="470" y="50" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-5" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="pUbv3LCWMTlTKQfLqutc-1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="230" y="140" as="sourcePoint" />
+            <mxPoint x="390" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-6" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="320" y="100" as="sourcePoint" />
+            <mxPoint x="470" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-7" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.354;entryY=1.038;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.747;exitY=0.14;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="pUbv3LCWMTlTKQfLqutc-1" target="pUbv3LCWMTlTKQfLqutc-3">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="400" y="230" as="sourcePoint" />
+            <mxPoint x="560" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-8" value="&lt;span style=&quot;font-size: 18px; text-wrap-mode: wrap;&quot;&gt;Contains the&amp;nbsp; implementation of the GUI&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-90" y="80" width="340" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-9" value="&lt;span style=&quot;font-size: 15px; text-wrap-mode: wrap;&quot;&gt;Contains the implementation of Client, Casa&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="570" y="80" width="320" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pUbv3LCWMTlTKQfLqutc-10" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Contains the implementation of generating the clients and queues,&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&amp;nbsp;the implementation of Strategy and Scheduler,&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&amp;nbsp;and the implementation of Simulation&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="150" y="350" width="520" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
