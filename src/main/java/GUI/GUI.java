@@ -26,31 +26,31 @@ public class GUI {
     private static void setPresetCase(int caseNumber) {
         switch (caseNumber) {
             case 1 -> {
-                frame.txtClients.setText("5");
+                frame.txtClients.setText("4");
                 frame.txtQueues.setText("2");
                 frame.txtArrivalMin.setText("2");
-                frame.txtArrivalMax.setText("5");
-                frame.txtServiceMin.setText("3");
-                frame.txtServiceMax.setText("6");
-                frame.txtSimTime.setText("30");
+                frame.txtArrivalMax.setText("30");
+                frame.txtServiceMin.setText("2");
+                frame.txtServiceMax.setText("4");
+                frame.txtSimTime.setText("60");
             }
             case 2 -> {
-                frame.txtClients.setText("20");
-                frame.txtQueues.setText("3");
-                frame.txtArrivalMin.setText("1");
-                frame.txtArrivalMax.setText("10");
-                frame.txtServiceMin.setText("2");
-                frame.txtServiceMax.setText("5");
+                frame.txtClients.setText("50");
+                frame.txtQueues.setText("5");
+                frame.txtArrivalMin.setText("2");
+                frame.txtArrivalMax.setText("40");
+                frame.txtServiceMin.setText("1");
+                frame.txtServiceMax.setText("7");
                 frame.txtSimTime.setText("60");
             }
             case 3 -> {
-                frame.txtClients.setText("50");
-                frame.txtQueues.setText("5");
-                frame.txtArrivalMin.setText("1");
-                frame.txtArrivalMax.setText("20");
-                frame.txtServiceMin.setText("2");
-                frame.txtServiceMax.setText("6");
-                frame.txtSimTime.setText("120");
+                frame.txtClients.setText("1000");
+                frame.txtQueues.setText("20");
+                frame.txtArrivalMin.setText("10");
+                frame.txtArrivalMax.setText("100");
+                frame.txtServiceMin.setText("3");
+                frame.txtServiceMax.setText("9");
+                frame.txtSimTime.setText("200");
             }
         }
     }
